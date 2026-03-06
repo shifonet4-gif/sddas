@@ -293,8 +293,8 @@ const HomeHero = ({ onSignUpClick, onWatchDemoClick }: { onSignUpClick: () => vo
           transition={{ duration: 0.8, ease: "easeOut" }}
           className="text-5xl md:text-7xl font-bold tracking-tighter mb-8 leading-[1.1] text-white"
         >
-          Find the Best <br />
-          IT <span className="text-brand-teal drop-shadow-[0_0_30px_rgba(45,212,191,0.2)]">Talent Globally</span>
+          {t.hero.title} <br />
+          IT <span className="text-brand-teal drop-shadow-[0_0_30px_rgba(45,212,191,0.2)]">{t.hero.titleAccent}</span>
         </motion.h1>
 
         <motion.p 
