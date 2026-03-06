@@ -5,12 +5,14 @@ interface LogoProps {
   isDark?: boolean;
 }
 
-const Logo: React.FC<LogoProps> = ({ className = "", isDark = false }) => {
+const Logo: React.FC<LogoProps> = ({ className = "" }) => {
   return (
     <div className={`flex items-center gap-0 ${className}`}>
-      <span className={`text-2xl font-extrabold tracking-tighter ${isDark ? 'text-[#6D28D9]' : 'text-white'}`}>DESK</span>
-      <span className="text-2xl font-extrabold tracking-tighter text-[#EC4899]">&</span>
-      <span className={`text-2xl font-extrabold tracking-tighter ${isDark ? 'text-[#6D28D9]' : 'text-white'}`}>NET</span>
+      <img 
+        src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/image-gSsCwqDpzHyNfaHb1zDAnNh9zPFiDX.png" 
+        alt="DESK&NET Logo" 
+        className="h-12 object-contain"
+      />
     </div>
   );
 };
